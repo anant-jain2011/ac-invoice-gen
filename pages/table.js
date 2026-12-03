@@ -570,7 +570,7 @@ const Table = () => {
     let amt = 0;
     voiceData.map(a => amt += +a.total_amount);
     setGt(amt);
-  }, [voiceData?.length]);
+  }, [voiceData]);
 
   useEffect(() => {
     let { type, id } = router.query;
