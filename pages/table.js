@@ -530,7 +530,7 @@ const Table = () => {
 
     const response = await ai.models.generateContent({
       model: "gemini-3.5-flash-lite",
-      contents: "Return the amount in words, and nothing else, for eg: 1234.7 -> 'one thousand two hundred thirty four rupees and seventy paise only', do not include the single quotes, only write paise when there is anything but 0 in the decimal part,  the num is : " + (gt * 1.18),
+      contents: "Return the amount in words, and nothing else, for eg: 1234.7 -> 'one thousand two hundred thirty four rupees and seventy paise only', do not include the single quotes, use indian naming conventions like lakhs and crores, only write paise when there is anything but 0 in the decimal part,  the num is : " + (gt * 1.18),
     });
 
     console.log(response.text);
