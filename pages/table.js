@@ -18,7 +18,7 @@ import Loader from "@/components/Loader";
 import { ToastContainer, toast } from 'react-toastify';
 import { GoogleGenAI } from "@google/genai";
 
-const gsts = ["05AAACI5950L1ZG", "24AAACI5950L1ZG"];
+const gsts = ["05AAACI5950L1ZG", "24AAACI5950L1ZG", "33AAACI5950L1ZH"];
 const adds = {
   "05AAACI5950L1ZG": <tbody>
     <tr>
@@ -58,6 +58,26 @@ const adds = {
     </tr>
     <tr>
       <td className="px-4">GUJARAT, INDIA - 387320</td>
+    </tr>
+  </tbody>,
+"33AAACI5950L1ZH":<tbody>
+    <tr>
+      <td className="px-4">TO,</td>
+    </tr>
+    <tr>
+      <td className="px-4">M/S ITC LTD (SBU-PPB),</td>
+    </tr>
+    <tr>
+      <td className="px-4">TVT PLANT,</td>
+    </tr>
+    <tr>
+      <td className="px-4">TIRUVOTTIYUR,</td>
+    </tr>
+    <tr>
+      <td className="px-4">CHENNAI - 600019</td>
+    </tr>
+    <tr>
+      <td className="px-4">33 TAMIL NADU, INDIA</td>
     </tr>
   </tbody>
 };
